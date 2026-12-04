@@ -610,7 +610,7 @@ body:has(.quarto-color-scheme-toggle.alternate) .underbrace-svg {
 }
 
 .publication-list {
-  --publication-badge-width: 8.65rem;
+  --publication-badge-width: 10rem;
   --publication-badge-text-size: 0.74rem;
   --publication-main-text-size: 0.88rem;
   --publication-author-text-size: 0.765rem;
@@ -633,6 +633,25 @@ body:has(.quarto-color-scheme-toggle.alternate) .underbrace-svg {
   gap: 0.55rem 0.75rem;
   align-items: baseline;
   margin-bottom: 0.3rem;
+}
+
+.publication-venue {
+  display: inline-flex;
+  flex: 0 0 var(--publication-badge-width);
+  align-items: baseline;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.publication-venue .publication-badge {
+  flex: 0 1 auto;
+  width: auto;
+}
+
+.publication-year {
+  color: var(--muted-ink);
+  font-size: var(--publication-badge-text-size);
+  font-weight: 500;
 }
 
 .publication-badge {
@@ -763,6 +782,14 @@ a.publication-title:hover {
 @media all and (max-width: 640px) {
   .publication-heading {
     display: block;
+  }
+
+  .publication-venue {
+    margin-bottom: 0.35rem;
+  }
+
+  .publication-venue .publication-badge {
+    margin-bottom: 0;
   }
 
   .publication-badge {
