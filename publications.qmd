@@ -57,7 +57,7 @@ toc: false
     <span class="publication-badge">AAAI Workshop 2027</span>
     <a class="publication-title" href="https://arxiv.org/abs/2612.04688">Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents</a>
   </div>
-  <p class="publication-authors">Sungmin Kang, <span class="term-highlight">Seok-Ju Hahn</span>, Zhengzhong Tu, <a href="https://kibaekkim.github.io">Kibaek Kim</a></p>
+  <p class="publication-authors"><a href="https://sungminkg.github.io">Sungmin Kang</a>, <span class="term-highlight">Seok-Ju Hahn</span>, <a href="https://vztu.github.io">Zhengzhong Tu</a>, <a href="https://kibaekkim.github.io">Kibaek Kim</a></p>
   <p class="publication-meta"><a href="https://agenticse-aaai.github.io">Agentic Software Engineering</a></p>
 </article>
 
