@@ -54,7 +54,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">AAAI Workshop</span><span class="publication-year">2027</span></span>
+    <span class="publication-badge">AAAI Workshop 2027</span>
     <a class="publication-title" href="https://arxiv.org/abs/2612.04688">Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents</a>
   </div>
   <p class="publication-authors"><a href="https://sungminkg.github.io">Sungmin Kang</a>, <span class="term-highlight">Seok-Ju Hahn</span>, <a href="https://vztu.github.io">Zhengzhong Tu</a>, <a href="https://kibaekkim.github.io">Kibaek Kim</a></p>
@@ -63,7 +63,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">Asilomar</span><span class="publication-year">2026</span></span>
+    <span class="publication-badge">Asilomar 2026</span>
     <span class="publication-title">Uncertainty-Aware Token Pruning for Vision Transformers under Distribution Shift</span>
   </div>
   <p class="publication-authors"><span class="term-highlight">Seok-Ju Hahn</span>*, <a href="https://www.linkedin.com/in/byeongwoo-an">Byeongwoo An</a>*, <a href="https://sites.google.com/view/eungjoolee/">Eungjoo Lee</a></p>
@@ -72,7 +72,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">NeurIPS</span><span class="publication-year">2025</span></span>
+    <span class="publication-badge">NeurIPS 2025</span>
     <a class="publication-title" href="https://openreview.net/forum?id=1GCWcrZTX8">Diffusion Federated Datasets</a>
   </div>
   <p class="publication-authors"><span class="term-highlight">Seok-Ju Hahn</span>, <a href="https://d3mlab.snu.ac.kr/members/professor">Junghye Lee</a></p>
@@ -81,7 +81,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">KDD</span><span class="publication-year">2024</span></span>
+    <span class="publication-badge">KDD 2024</span>
     <a class="publication-title" href="https://arxiv.org/abs/2406.01833">CAFO: Feature-Centric Explanation on Time Series Classification</a>
   </div>
   <p class="publication-authors"><a href="https://sites.google.com/view/jaeho-kim">Jaeho Kim</a>, <span class="term-highlight">Seok-Ju Hahn</span>, <a href="https://tsi-yoontae.github.io/#members">Yoontae Hwang</a>, <a href="https://d3mlab.snu.ac.kr/members/professor">Junghye Lee</a>, <a href="https://sites.google.com/view/seulkilee">Seulki Lee</a></p>
@@ -90,7 +90,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">ICML</span><span class="publication-year">2024</span></span>
+    <span class="publication-badge">ICML 2024</span>
     <a class="publication-title" href="https://proceedings.mlr.press/v235/hahn24a.html">Pursuing Overall Welfare in Federated Learning through Sequential Decision Making</a>
   </div>
   <p class="publication-authors"><span class="term-highlight">Seok-Ju Hahn</span>, <a href="https://sdm.unist.ac.kr/professor/">Gi-Soo Kim</a>, <a href="https://d3mlab.snu.ac.kr/members/professor">Junghye Lee</a></p>
@@ -99,7 +99,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">KDD</span><span class="publication-year">2022</span></span>
+    <span class="publication-badge">KDD 2022</span>
     <a class="publication-title" href="https://dl.acm.org/doi/abs/10.1145/3534678.3539254">Connecting Low-Loss Subspace for Personalized Federated Learning</a>
   </div>
   <p class="publication-authors"><span class="term-highlight">Seok-Ju Hahn</span>, <a href="https://www.linkedin.com/in/minwoojeong">Minwoo Jeong</a>, <a href="https://d3mlab.snu.ac.kr/members/professor">Junghye Lee</a></p>
@@ -108,7 +108,7 @@ toc: false
 
 <article class="publication-item">
   <div class="publication-heading">
-    <span class="publication-venue"><span class="publication-badge">eBioMedicine</span><span class="publication-year">2022</span></span>
+    <span class="publication-badge">eBioMedicine 2022</span>
     <a class="publication-title" href="https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(22)00565-5/fulltext">Prediction of Type 2 Diabetes using Genome-wide Polygenic Risk Score and Metabolic Profiles: A Machine Learning Analysis of Population-based 10-year Prospective Cohort Study</a>
   </div>
   <p class="publication-authors"><span class="term-highlight">Seok-Ju Hahn</span>*, <a href="https://sites.google.com/view/suhyeon-kim/professor">Suhyeon Kim</a>*, <a href="https://www.linkedin.com/in/%EC%98%81%EC%8B%9D-%EC%B5%9C-278058239/">Young Sik Choi</a>, <a href="https://d3mlab.snu.ac.kr/members/professor">Junghye Lee</a>, <a href="https://scholar.google.com/citations?user=hk9Rh78AAAAJ">Jihun Kang</a></p>
